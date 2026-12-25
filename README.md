@@ -62,13 +62,11 @@
 
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Taha-Shaikh7&theme=tokyonight&utcOffset=+5" width="35%"><br>
 
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Taha-Shaikh7&theme=tokyonight" width="100%">
-</p>
+ 
 
 ## 📈 Contribution Activity
 
-<p>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Taha-Shaikh7&theme=tokyonight&utcOffset=5" />
+ <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Taha-Shaikh7&theme=tokyonight" width="100%">
 </p>
 
 <!-- Snake Game Repo View -->
