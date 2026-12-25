@@ -68,9 +68,8 @@
 ## 📈 Contribution Activity
 
 <p>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Taha-Shaikh7&theme=tokyo-night&hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Taha-Shaikh7&theme=tokyo-night&hide_border=true&v=2" />
 </p>
-
 <!-- Snake Game Repo View -->
 <div align="center">
 
